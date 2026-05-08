@@ -1,0 +1,76 @@
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-color: #f0f2f5;
+    font-family: Arial, sans-serif;
+}
+
+.game-container {
+    text-align: center;
+    background: white;
+    padding: 2rem;
+    border-radius: 15px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+}
+
+.dice {
+    width: 100px;
+    height: 100px;
+    margin: 20px auto;
+    border: 4px solid #333;
+    border-radius: 10px;
+    background-color: #fff;
+    transition: transform 0.2s;
+
+    /* NOUVEAU : On gère la superposition */
+    position: relative; /* Nécessaire pour les enfants absolus */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    /* NOUVEAU : On charge le logo en arrière-plan */
+    background-image: url('croix-de-vie.jpg');
+    background-size: 125%; /* Taille du logo dans le dé */
+    background-repeat: no-repeat;
+    background-position: center;
+    /* Optionnel : rendre le logo un peu transparent */
+    /* opacity: 0.8; */ 
+}
+
+/* Le style du chiffre */
+#dice-number {
+    font-size: 3rem; /* Très gros */
+    font-weight: bold;
+    color: #fff; /* Couleur du chiffre */
+    z-index: 2; /* S'assure qu'il est par-dessus le fond */
+ 
+  
+}
+button {
+    padding: 10px 25px;
+    font-size: 1.2rem;
+    cursor: pointer;
+    background-color: #1D4ED8; /* Bleu ambulancier */
+    color: white;
+    border: none;
+    border-radius: 5px;
+}
+
+button:hover {
+    background-color: #1e40af;
+}
+
+/* Animation de secousse */
+.shake {
+    animation: shake 0.3s;
+}
+
+@keyframes shake {
+    0% { transform: rotate(0deg); }
+    25% { transform: rotate(10deg); }
+    50% { transform: rotate(-10deg); }
+    75% { transform: rotate(10deg); }
+    100% { transform: rotate(0deg); }
+}
