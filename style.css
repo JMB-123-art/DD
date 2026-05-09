@@ -1,10 +1,18 @@
-body {
+bbody {
+    margin: 0;
     display: flex;
     justify-content: center;
     align-items: center;
-    height: 100vh;
-    background-color: #f0f2f5;
-    font-family: Arial, sans-serif;
+    min-height: 100vh;
+    background-color: #f0f0f0;
+    overflow: hidden;
+}
+
+/* Ensuite ton canvas */
+canvas {
+    background-color: white;
+    border: 1px solid #000;
+    touch-action: none; /* TRÈS IMPORTANT pour le mobile */
 }
 
 .game-container {
